@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /why-we-started
+Allow: /contact
+Allow: /careers
+Allow: /pricing
+Allow: /sitemap
+Allow: /privacy
+Allow: /terms
+Allow: /refunds
+Disallow: /today
+Disallow: /plan
+Disallow: /log
+Disallow: /coach
+Disallow: /progress
+Disallow: /achievements
+Disallow: /reports
+Disallow: /billing
+Disallow: /settings
+Disallow: /admin
+
+Sitemap: /sitemap.xml

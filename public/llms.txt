@@ -1,0 +1,20 @@
+# FitMate AI
+
+> A mobile-first personal wellness web app helping urban Indian adults (18+) lose weight sustainably through a friendly mascot, personalised Indian meal plans, AI wellness coaching, and shame-free habit gamification.
+
+## Public Pages
+- / : Landing page with product overview, pricing comparison, and privacy promise
+- /about : About FitMate AI
+- /why-we-started : Founding motivation and principles
+- /pricing : Free vs Pro (Rs 189/month, test mode) comparison
+- /contact : Contact form and support channels
+- /careers : Open roles
+- /sitemap : Human-readable sitemap of public pages
+- /privacy : Privacy policy and India DPDP Act alignment
+- /terms : Terms of use
+- /refunds : Refund policy
+
+## Safety & Scope
+- FitMate AI is a wellness companion, not a medical diagnosis or prescription tool.
+- Users must be 18+ and provide explicit consent before health data is saved.
+- Calorie floors (1200 kcal female, 1500 kcal male/unspecified) are enforced strictly in code.

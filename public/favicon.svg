@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="30" fill="#157F4C"/>
+  <!-- Sprout stem & single leaf -->
+  <path d="M64 38 C64 24, 72 16, 86 16 C86 30, 76 38, 64 38 Z" fill="#F59E0B"/>
+  <path d="M64 42 L64 28" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <!-- Rounded friendly sprout body -->
+  <circle cx="64" cy="74" r="36" fill="#FFFFFF"/>
+  <!-- Large friendly eyes -->
+  <circle cx="51" cy="70" r="6" fill="#1F2937"/>
+  <circle cx="77" cy="70" r="6" fill="#1F2937"/>
+  <circle cx="53" cy="68" r="2" fill="#FFFFFF"/>
+  <circle cx="79" cy="68" r="2" fill="#FFFFFF"/>
+  <!-- Warm smile -->
+  <path d="M52 84 Q64 94 76 84" fill="none" stroke="#157F4C" stroke-width="5" stroke-linecap="round"/>
+</svg>

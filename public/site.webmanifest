@@ -1,0 +1,13 @@
+{
+  "name": "FitMate AI — Personal Wellness Companion",
+  "short_name": "FitMate AI",
+  "description": "Sustainable weight-loss and healthy habit companion built for urban Indian adults.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAFAF7",
+  "theme_color": "#157F4C",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "./apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
